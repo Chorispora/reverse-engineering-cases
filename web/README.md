@@ -1,3 +1,3 @@
-# Web 逆向案例
+# Web 逆向案例 / Web Reverse Engineering Cases
 
-案例列表见根 [README](../README.md) 的案例目录。
+案例列表见根 [README](../README.md)（[English](../README.en.md)）。

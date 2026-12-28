@@ -22,6 +22,7 @@
 | Android | 2026-12-21 | 某短视频 App `sig` / `__NS_sig3` / `__NS_xfalcon` 签名还原 | 请求签名 / Native 算法 | [DecryptHub](https://decrypthub.com/p/ai-app-sig-ns-sig3-2ede00) | [`android/shortvideo-sign-sig3`](android/shortvideo-sign-sig3/) |
 | Android | 2026-12-24 | 某本地生活 App `mtgsig` v3.0 与 DFP `fingerPrintData` 还原 | 请求签名 / DFP 指纹 | [DecryptHub](https://decrypthub.com/p/ai-app-mtgsig-dfp-3e842e) | [`android/locallife-mtgsig-dfp`](android/locallife-mtgsig-dfp/) |
 | Android | 2026-12-26 | 某购物 App 10.70.20 `libsgmainso.so` 签名（`x-sign`/`x-mini-wua`/`x-sgext`/`wua`）与设备注册还原 | 请求签名 / 自建 VM / 设备注册 | [DecryptHub](https://decrypthub.com/p/app-10-70-20-66c51a) | [`android/shopping-xsign-wua`](android/shopping-xsign-wua/) |
+| iOS | 2026-12-28 | 某购物 App（iOS 8.37.0）`anti-token` / DFP 信封 / `rctk-sign` 还原与边界分析 | 请求签名 / DFP 信封 / 协议分析 | [DecryptHub](https://decrypthub.com/p/ai-app-anti-token-dfp-1b40f1) | [`ios/shopping-antitoken-dfp`](ios/shopping-antitoken-dfp/) |
 
 ## 目录结构
 

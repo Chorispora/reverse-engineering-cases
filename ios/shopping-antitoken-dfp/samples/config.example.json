@@ -1,0 +1,9 @@
+{
+  "bundle_id": "<pkg>",
+  "app_version": "8.37.0",
+  "host": "<host>",
+  "anti_token_key_ascii": "<16-byte-key>",
+  "dfp_rsa_e": 65537,
+  "dfp_rsa_n_hex": "<1024-bit-rsa-modulus-hex>",
+  "notes": "Copy to local_config.json (do not commit) and fill target constants extracted from your own test sample."
+}
